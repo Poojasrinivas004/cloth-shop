@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fashion World - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { background-color: #f8f9fa; }
+        .navbar { background-color: #d96161; }
+        .navbar-brand { color: #1b181a !important; font-weight: bold; }
+        .nav-link { color: white !important; }
+        .hero {
+            background: linear-gradient(90deg, #0009, #0004),
+            url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600');
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .hero h1 { font-size: 50px; font-weight: bold; }
+        .product-card img { height: 250px; object-fit: cover; }
+        .product-card { transition: 0.3s; }
+        .product-card:hover { transform: translateY(-5px); }
+        footer { background: #252525; color: white; }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+    <a class="navbar-brand" href="index.html">FASHION WORLD</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+    <h1>Discover Your Style</h1>
+    <h3>Fashion That Makes You Beautiful</h3>
+    <p>Explore the latest collection of fashionable clothing.</p>
+    <a href="products.html" class="btn btn-danger btn-lg">Shop Now</a>
+</div>
+</section>
+
+<section class="container py-5">
+    <h2 class="text-center mb-4">Our Categories</h2>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://img.magnific.com/free-photo/young-handsome-man-street-outfit_1303-19654.jpg?semt=ais_hybrid&w=740&q=80">
+                <div class="card-body text-center">
+                    <h4>Men's Fashion</h4>
+                    <p>Trendy shirts, jeans, trousers and jackets.</p>
+                    <a href="products.html" class="btn btn-dark">Explore</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzOVmLX3zvmmRwAJArh4kVSRHfqqC78smRYUQG4x4nSvWbOeYaJjQ2COw&s=10">
+                <div class="card-body text-center">
+                    <h4>Women's Fashion</h4>
+                    <p>Beautiful kurtis, dresses, sarees and tops.</p>
+                    <a href="products.html" class="btn btn-dark">Explore</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUg4GvxmdGS6o1YshDIR-iAJbAAmsBHkmwqv6DR7Ngrw&s=10">
+                <div class="card-body text-center">
+                    <h4>Kids' Fashion</h4>
+                    <p>Comfortable and colourful outfits for kids.</p>
+                    <a href="products.html" class="btn btn-dark">Explore</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="bg-light py-5">
+<div class="container text-center">
+    <h2>Special Offers</h2>
+    <h3 class="text-danger mt-3">UP TO 50% OFF</h3>
+    <p>Enjoy amazing discounts on our latest clothing collections.</p>
+    <a href="products.html" class="btn btn-danger">View Collection</a>
+</div>
+</section>
+
+<section class="container py-5">
+    <h2 class="text-center mb-4">Why Choose Us?</h2>
+    <div class="row text-center g-4">
+        <div class="col-md-3">
+            
+            <h3>Latest Fashion</h3>
+            <p>Trendy and stylish collections.</p>
+        </div>
+        <div class="col-md-3">
+            
+            <h3>Affordable Prices</h3>
+            <p>Fashion within your budget.</p>
+        </div>
+        <div class="col-md-3">
+            
+            <h3>Best Quality</h3>
+            <p>Quality fabrics and designs.</p>
+        </div>
+        <div class="col-md-3">
+            
+            <h3>Fast Delivery</h3>
+            <p>Quick and safe delivery.</p>
+        </div>
+    </div>
+</section>
+
+<footer class="py-4 mt-4">
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <h4>Fashion World</h4>
+            <p>Your destination for stylish and affordable clothing for the entire family.</p>
+        </div>
+        <div class="col-md-4">
+            <h5>Quick Links</h5>
+            <p><a href="index.html" class="text-white">Home</a></p>
+            <p><a href="products.html" class="text-white">Products</a></p>
+            <p><a href="contact.html" class="text-white">Contact Us</a></p>
+        </div>
+        <div class="col-md-4">
+            <h5>Contact Information</h5>
+            <p>Email: fashionworld@gmail.com</p>
+            <p>Phone: +91 8015162754</p>
+            <p>Location: Tamil Nadu, India</p>
+        </div>
+    </div>
+    <hr>
+    <p class="text-center mb-0">© 2026 Fashion World. All Rights Reserved.</p>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
